@@ -1,6 +1,7 @@
 |SI.NO|NAME|ADDRESS|HOBBY|PHOTO|
-|-----|----|-------|-----|-----|
-|1.|revanasiddesh kuragodi|bankapur|cricket|![IMG_20221006_145400_265](https://user-images.githubusercontent.com/120156098/207248372-656395a5-019a-45e1-9cc2-76e0d496caf1.jpg)
-|2.|sonal pada|belgavi|singing|![IMG_20221209_091207_721](https://user-images.githubusercontent.com/120156098/207262516-37580378-88dd-40f4-8127-5b8cc313d333.jpg)
-|3.|sahil |belgavi|cricket|![IMG_20221209_091210_231](https://user-images.githubusercontent.com/120156098/207262848-571b817a-1e6f-4798-9347-aa73904efda1.jpg)
+|-----|----|-------|-----|------|
+|1.|revanasiddesh kuragodi|bankapur|cricket|<img src="https://user-images.githubusercontent.com/120156098/207825523-363b858e-50ab-4a6d-aacc-0c8f497d1aed.png?raw=true" width="100">|
+|2.|sonal pada|belgavi|singing|<img src="https://user-images.githubusercontent.com/120156098/207826265-9401dcb3-4a8e-4c97-b2e6-7b2a3d226020.png?raw=true" width="100">|
+|3.|sahil |belgavi|cricket|<img src="https://user-images.githubusercontent.com/120156098/207826828-f85c1932-a030-4ef8-ab3e-39112e556e9c.png?raw=true" width="100">|
+
 
